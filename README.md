@@ -1,3 +1,5 @@
+
+
 # Creator Playbook
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -15,6 +17,8 @@
 
     creator-playbook/
     ├── skills/                  可分发的 Agent Skill
+    │   ├── video-script-writer/ 完整视频口播脚本 Skill
+    │   ├── video-hook-builder/  视频开头与前 30 秒优化 Skill
     │   └── knowledge-video-sfx/ 知识视频语义音效 Spotting Skill
     ├── video/
     │   ├── styles/              视觉样式与设计系统
